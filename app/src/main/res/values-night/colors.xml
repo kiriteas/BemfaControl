@@ -1,0 +1,30 @@
+<resources>
+    <!-- 主色调在夜间略微调暗一点 -->
+    <color name="appPrimary">#90CAF9</color>
+    <color name="appPrimaryVariant">#42A5F5</color>
+    <color name="appOnPrimary">#000000</color>
+
+    <color name="appSecondary">#03DAC5</color>
+    <color name="appOnSecondary">#000000</color>
+
+    <!-- 夜间背景：深灰而不是纯黑 -->
+    <color name="appBackground">#121212</color>
+    <color name="surfaceColor">#1E1E1E</color>
+    <color name="appStatusBar">#000000</color>
+
+    <!-- 文字颜色（夜间白色） -->
+    <color name="textPrimary">#FFFFFF</color>
+    <color name="textSecondary">#B3B3B3</color>
+
+    <!-- 卡片背景：略微亮一点的深灰 -->
+    <color name="cardBackground">#1E1E1E</color>
+
+    <!-- 历史消息 / Mine / 设置页面通用 -->
+    <color name="historyTextColor">@color/textPrimary</color>
+    <color name="historyBackground">@color/appBackground</color>
+    <!-- 👇 同样补上这几个 -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="black">#FF000000</color>
+</resources>

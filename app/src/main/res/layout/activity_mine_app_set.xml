@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layoutMineAppSetRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/appBackground">
+
+    <!-- 顶部透明占位：整体下移 72dp -->
+    <View
+        android:id="@+id/viewTopSpacer"
+        android:layout_width="0dp"
+        android:layout_height="72dp"
+        android:background="@android:color/transparent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- 顶部返回按钮 -->
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="@android:color/transparent"
+        android:src="@android:drawable/ic_media_previous"
+        android:hint="@color/textPrimary"
+        android:contentDescription="返回"
+        app:layout_constraintTop_toBottomOf="@id/viewTopSpacer"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- 标题 -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="APP参数设置"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/textPrimary"
+        android:layout_marginStart="8dp"
+        app:layout_constraintStart_toEndOf="@id/btnBack"
+        app:layout_constraintTop_toTopOf="@id/btnBack" />
+
+    <!-- 内容区域 -->
+    <LinearLayout
+        android:id="@+id/layoutContent"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/btnBack"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- 主页面自动更新时间设置 -->
+        <LinearLayout
+            android:id="@+id/itemMainInterval"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="12dp"
+            android:background="@color/cardBackground"
+            android:elevation="2dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:id="@+id/tvMainIntervalTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="主页面自动更新时间(秒)"
+                android:textSize="16sp"
+                android:textColor="@color/textPrimary" />
+
+            <TextView
+                android:id="@+id/tvMainIntervalValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="30s"
+                android:textSize="16sp"
+                android:textColor="@color/textPrimary" />
+        </LinearLayout>
+
+        <!-- 设备页面自动更新时间设置 -->
+        <LinearLayout
+            android:id="@+id/itemSingleInterval"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="12dp"
+            android:background="@color/cardBackground"
+            android:elevation="2dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:id="@+id/tvSingleIntervalTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="设备页面自动更新时间(秒)"
+                android:textSize="16sp"
+                android:textColor="@color/textPrimary" />
+
+            <TextView
+                android:id="@+id/tvSingleIntervalValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="30s"
+                android:textSize="16sp"
+                android:textColor="@color/textPrimary" />
+        </LinearLayout>
+
+        <!-- 设备丢包重试次数 -->
+        <LinearLayout
+            android:id="@+id/itemRetryCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="12dp"
+            android:background="@color/cardBackground"
+            android:elevation="2dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:id="@+id/tvRetryCountTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="设备丢包重试次数"
+                android:textSize="16sp"
+                android:textColor="@color/textPrimary" />
+
+            <TextView
+                android:id="@+id/tvRetryCountValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3次"
+                android:textSize="16sp"
+                android:textColor="@color/textPrimary" />
+        </LinearLayout>
+
+        <!-- 设备丢包重试时间 -->
+        <LinearLayout
+            android:id="@+id/itemRetryInterval"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="12dp"
+            android:background="@color/cardBackground"
+            android:elevation="2dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:id="@+id/tvRetryIntervalTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="设备丢包重试时间(秒)"
+                android:textSize="16sp"
+                android:textColor="@color/textPrimary" />
+
+            <TextView
+                android:id="@+id/tvRetryIntervalValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1s"
+                android:textSize="16sp"
+                android:textColor="@color/textPrimary" />
+        </LinearLayout>
+
+        <!-- 通知设置 -->
+        <LinearLayout
+            android:id="@+id/itemNotifySettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="12dp"
+            android:background="@color/cardBackground"
+            android:elevation="2dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground">
+
+            <TextView
+                android:id="@+id/tvNotifySettingsTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="通知设置"
+                android:textSize="16sp"
+                android:textColor="@color/textPrimary" />
+
+            <TextView
+                android:id="@+id/tvNotifySettingsSummary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="点击设置"
+                android:textSize="16sp"
+                android:textColor="@color/textSecondary" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

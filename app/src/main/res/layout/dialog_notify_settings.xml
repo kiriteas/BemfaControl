@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="@color/cardBackground">
+
+    <CheckBox
+        android:id="@+id/cbNotifyReplyFail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="设备回复失败通知"
+        android:textColor="@color/textPrimary" />
+
+    <CheckBox
+        android:id="@+id/cbNotifyOffline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="设备掉线通知"
+        android:textColor="@color/textPrimary" />
+
+    <CheckBox
+        android:id="@+id/cbNotifyOnline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="设备上线通知"
+        android:textColor="@color/textPrimary" />
+
+    <CheckBox
+        android:id="@+id/cbNotifyException"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="设备异常通知"
+        android:textColor="@color/textPrimary" />
+
+    <Button
+        android:id="@+id/btnNotifyConfirm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="确定"
+        android:layout_marginTop="16dp"
+        android:textColor="@color/appOnPrimary"
+        android:backgroundTint="@color/appPrimary" />
+
+</LinearLayout>

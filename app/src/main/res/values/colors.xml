@@ -1,0 +1,31 @@
+<resources>
+<!-- 主色调（按钮、图标等） -->
+<color name="appPrimary">#2196F3</color>
+<color name="appPrimaryVariant">#1976D2</color>
+<color name="appOnPrimary">#FFFFFF</color>
+
+<!-- 副色 -->
+<color name="appSecondary">#03DAC5</color>
+<color name="appOnSecondary">#000000</color>
+
+<!-- 整体背景 / 状态栏 -->
+<color name="appBackground">#FFFFFF</color>
+<color name="surfaceColor">#FFFFFF</color>
+<color name="appStatusBar">#1976D2</color>
+
+<!-- 文字颜色（白天） -->
+<color name="textPrimary">#212121</color>
+<color name="textSecondary">#666666</color>
+
+<!-- 卡片、列表 item 背景 -->
+<color name="cardBackground">#FFFFFF</color>
+
+<!-- 历史消息 / Mine / 设置页面通用 -->
+<color name="historyTextColor">@color/textPrimary</color>
+<color name="historyBackground">@color/appBackground</color>
+    <!-- 👇 把下面这些补上（可以直接复制） -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="black">#FF000000</color>
+</resources>

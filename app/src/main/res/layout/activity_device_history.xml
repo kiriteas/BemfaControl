@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layoutDeviceHistoryRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/appBackground">
+
+    <!-- 顶部空白占位，整体下移 72dp -->
+    <View
+        android:id="@+id/viewTopSpacer"
+        android:layout_width="0dp"
+        android:layout_height="72dp"
+        android:background="@android:color/transparent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- 左上角返回按钮 -->
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="@android:color/transparent"
+        android:src="@android:drawable/ic_media_previous"
+        android:tint="@color/textPrimary"
+        android:contentDescription="返回"
+        app:layout_constraintTop_toBottomOf="@id/viewTopSpacer"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- 中间设备名称 -->
+    <TextView
+        android:id="@+id/tvDeviceTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="设备名称"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="@color/textPrimary"
+        app:layout_constraintTop_toTopOf="@id/btnBack"
+        app:layout_constraintBottom_toBottomOf="@id/btnBack"
+        app:layout_constraintStart_toEndOf="@id/btnBack"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- 中间历史消息列表 -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvHistory"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:overScrollMode="ifContentScrolls"
+        android:background="@color/historyBackground"
+        app:layout_constraintTop_toBottomOf="@id/btnBack"
+        app:layout_constraintBottom_toTopOf="@id/etHistoryCommand"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- 底部输入框 -->
+    <EditText
+        android:id="@+id/etHistoryCommand"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="输入要发送的指令"
+        android:textColor="@color/textPrimary"
+        android:textColorHint="@color/textSecondary"
+        android:background="@color/cardBackground"
+        android:padding="8dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/btnHistorySend"
+        android:layout_marginBottom="8dp" />
+
+    <!-- 最下方发送按钮 -->
+    <Button
+        android:id="@+id/btnHistorySend"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="发送消息"
+        android:textColor="@color/appOnPrimary"
+        android:backgroundTint="@color/appPrimary"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

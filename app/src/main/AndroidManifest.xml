@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- 允许访问网络 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BemfaControl"
+        tools:targetApi="31">
+
+        <!-- 设备详情页面 Single_device_page -->
+        <activity
+            android:name=".ui.device.SingleDeviceActivity"
+            android:exported="false" />
+
+        <!-- 添加设备页面 Set_add_page -->
+        <activity
+            android:name=".ui.set.SetAddActivity"
+            android:exported="false" />
+
+        <!-- 推送指令页面 Set_push_page -->
+        <activity
+            android:name=".ui.set.SetPushActivity"
+            android:exported="false" />
+
+        <!-- 主 Activity，带启动入口 -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.set.HideDeviceActivity" />
+
+        <activity
+            android:name=".ui.mine.MineAppSetActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.device.DeviceHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.set.DeviceManageActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

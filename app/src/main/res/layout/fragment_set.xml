@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/appBackground"
+    android:paddingTop="?attr/actionBarSize">   <!-- 整体往下移动一段（等于标题栏高度） -->
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <!-- 密钥设置 -->
+        <TextView
+            android:id="@+id/itemKeySetting"
+            style="@style/Widget.AppCompat.TextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:textColor="@color/textPrimary"
+            android:text="密钥设置"
+            android:textSize="16sp" />
+
+        <!-- 设备类型设置 -->
+        <TextView
+            android:id="@+id/itemTypeSetting"
+            style="@style/Widget.AppCompat.TextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="设备类型设置"
+            android:textSize="16sp" />
+
+        <!-- 添加设备 -->
+        <TextView
+            android:id="@+id/itemAddDevice"
+            style="@style/Widget.AppCompat.TextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="隐藏设备"
+            android:textSize="16sp" />
+
+        <!-- 推送指令 -->
+        <TextView
+            android:id="@+id/itemPushCommand"
+            style="@style/Widget.AppCompat.TextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="推送指令"
+            android:textSize="16sp" />
+
+        <!-- 删除设备 -->
+        <TextView
+            android:id="@+id/itemDeleteDevice"
+            style="@style/Widget.AppCompat.TextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="删除设备"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+</ScrollView>

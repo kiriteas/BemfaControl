@@ -1,0 +1,24 @@
+<resources>
+
+<!-- 全局 App 主题：跟随系统深色 / 浅色 -->
+<style name="Theme.BemfaControl" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    <!-- 这里使用我们自己定义的颜色 -->
+    <item name="colorPrimary">@color/appPrimary</item>
+    <item name="colorPrimaryVariant">@color/appPrimaryVariant</item>
+    <item name="colorOnPrimary">@color/appOnPrimary</item>
+
+    <item name="colorSecondary">@color/appSecondary</item>
+    <item name="colorOnSecondary">@color/appOnSecondary</item>
+
+    <!-- 背景 & 文字颜色 -->
+    <item name="android:windowBackground">@color/appBackground</item>
+    <item name="android:textColorPrimary">@color/textPrimary</item>
+    <item name="android:textColorSecondary">@color/textSecondary</item>
+
+    <!-- Material 里的 surface / background，用在卡片、页面背景上 -->
+    <item name="colorSurface">@color/surfaceColor</item>
+    <item name="android:navigationBarColor">@color/appBackground</item>
+    <item name="android:statusBarColor">@color/appStatusBar</item>
+</style>
+
+</resources>
